@@ -1,0 +1,7 @@
+---
+import pages from '../../content/pages.json';
+import ColecaoLanding from '../../layouts/ColecaoLanding.astro';
+import content from '../../content/beatrix-potter.html?raw';
+const page = pages.find(p => p.key === 'beatrix-potter');
+---
+<ColecaoLanding page={page} content={content} />

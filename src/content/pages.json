@@ -125,5 +125,161 @@
       "sku": "5981819.187092.0",
       "baseKitId": "110270733"
     }
+  },
+  {
+    "key": "beatrix-potter",
+    "slug": "beatrix-potter",
+    "template": "colecao",
+    "delivery": "production",
+    "name": "Coleção Beatrix Potter",
+    "title": "Coleção Beatrix Potter – Editora João e Maria",
+    "description": "Três livros. O universo encantado de Beatrix Potter em edições fiéis ao projeto original da autora e escritas em bom português.",
+    "heroImage": "/media/colecoes/beatrix-i/hero-livros-760.webp",
+    "socialImage": "/media/colecoes/beatrix-i/compartilhar-beatrix-potter.jpg",
+    "status": "published",
+    "productUrl": "https://www.joaoemariaeditora.com.br/kit/combo-beatrix-potter-i/",
+    "pricing": {
+      "full": 138,
+      "retailDiscount": 20,
+      "subscriberDiscount": 0,
+      "installments": 5,
+      "verified": true
+    },
+    "storeLinks": 4,
+    "indexable": false,
+    "source": {
+      "origin": "https://clube.joaoemariaeditora.com.br/beatrix-potter/",
+      "frozenAt": "2026-12-14",
+      "pricesVerifiedAt": "2026-12-14"
+    },
+    "commerce": {
+      "wbuyId": "5013167",
+      "sku": "5013167.325266.0"
+    }
+  },
+  {
+    "key": "beatrix-potter-a",
+    "slug": "beatrix-potter-a",
+    "template": "colecao",
+    "delivery": "production",
+    "name": "Coleção Beatrix Potter",
+    "title": "Coleção Beatrix Potter – Editora João e Maria – A",
+    "description": "A magia de Beatrix Potter continua: mais 5 histórias clássicas, em belas e bem traduzidas edições vintage, para sua família descobrir.",
+    "heroImage": "/media/colecoes/beatrix-ii/hero-livros-760.webp",
+    "socialImage": "/media/colecoes/beatrix-ii/compartilhar-beatrix-potter-a.jpg",
+    "status": "published",
+    "productUrl": "https://www.joaoemariaeditora.com.br/kit/combo-beatrix-potter-ii/",
+    "pricing": {
+      "full": 230,
+      "retailDiscount": 20,
+      "subscriberDiscount": 0,
+      "installments": 9,
+      "verified": true
+    },
+    "storeLinks": 6,
+    "indexable": false,
+    "source": {
+      "origin": "https://clube.joaoemariaeditora.com.br/beatrix-potter-a/",
+      "frozenAt": "2026-12-14",
+      "pricesVerifiedAt": "2026-12-14"
+    },
+    "commerce": {
+      "wbuyId": "5013964",
+      "sku": "5013964.325266.0"
+    }
+  },
+  {
+    "key": "beatrix-potter-b",
+    "slug": "beatrix-potter-b",
+    "template": "colecao",
+    "delivery": "production",
+    "name": "Coleção Beatrix Potter",
+    "title": "Coleção Beatrix Potter – Editora João e Maria – B",
+    "description": "Cinco livros. O universo encantado de Beatrix Potter em edições fiéis ao projeto original da autora e escritas em bom português.",
+    "heroImage": "/media/colecoes/beatrix-ii/hero-livros-760.webp",
+    "socialImage": "/media/colecoes/beatrix-ii/compartilhar-beatrix-potter-b.jpg",
+    "status": "published",
+    "productUrl": "https://www.joaoemariaeditora.com.br/kit/combo-beatrix-potter-ii/",
+    "pricing": {
+      "full": 230,
+      "retailDiscount": 20,
+      "subscriberDiscount": 0,
+      "installments": 9,
+      "verified": true
+    },
+    "storeLinks": 6,
+    "indexable": false,
+    "source": {
+      "origin": "https://clube.joaoemariaeditora.com.br/beatrix-potter-b/",
+      "frozenAt": "2026-12-14",
+      "pricesVerifiedAt": "2026-12-14"
+    },
+    "commerce": {
+      "wbuyId": "5013964",
+      "sku": "5013964.325266.0"
+    }
+  },
+  {
+    "key": "beatrix-potter-iii",
+    "slug": "beatrix-potter-iii",
+    "template": "colecao",
+    "delivery": "production",
+    "name": "Coleção Beatrix Potter III",
+    "title": "Coleção Beatrix Potter III – Editora João e Maria",
+    "description": "O universo encantado de Beatrix Potter recebe mais 5 histórias, em edições fiéis ao projeto original da autora e com cuidadosa tradução.",
+    "heroImage": "/media/colecoes/beatrix-iii/hero-livros-760.webp",
+    "socialImage": "/media/colecoes/beatrix-iii/compartilhar-beatrix-potter-iii.jpg",
+    "status": "published",
+    "productUrl": "https://www.joaoemariaeditora.com.br/combo-beatrix-potter-iii/",
+    "pricing": {
+      "full": 230,
+      "retailDiscount": 20,
+      "subscriberDiscount": 0,
+      "installments": 9,
+      "verified": true
+    },
+    "storeLinks": 6,
+    "indexable": false,
+    "source": {
+      "origin": "https://clube.joaoemariaeditora.com.br/beatrix-potter-iii/",
+      "frozenAt": "2026-12-14",
+      "pricesVerifiedAt": "2026-12-14"
+    },
+    "commerce": {
+      "wbuyId": "5250529",
+      "sku": "5250529.325266.0"
+    }
+  },
+  {
+    "key": "meus-primeiros-poemas-ilustrados",
+    "slug": "meus-primeiros-poemas-ilustrados",
+    "template": "colecao",
+    "delivery": "production",
+    "name": "Meus Primeiros Poemas Ilustrados",
+    "title": "Meus Primeiros Poemas Ilustrados – Editora João e Maria",
+    "description": "Rimas que encantam, páginas que resistem! Três livrinhos cartonados de poesia, numa caixinha, para a hora da leitura com o bebê.",
+    "heroImage": "/media/colecoes/poemas/hero-celular-760.webp",
+    "socialImage": "/media/colecoes/poemas/compartilhar-meus-primeiros-poemas-ilustrados.jpg",
+    "status": "published",
+    "productUrl": "https://www.joaoemariaeditora.com.br/meus-primeiros-poemas-ilustrados/",
+    "pricing": {
+      "full": 64.9,
+      "retailDiscount": 0,
+      "subscriberDiscount": 0,
+      "installments": 3,
+      "verified": true
+    },
+    "storeLinks": 3,
+    "indexable": false,
+    "source": {
+      "origin": "https://clube.joaoemariaeditora.com.br/meus-primeiros-poemas-ilustrados/",
+      "frozenAt": "2026-12-14",
+      "pricesVerifiedAt": "2026-12-14"
+    },
+    "commerce": {
+      "wbuyId": "4496415",
+      "sku": "4496415.185202.0"
+    },
+    "heroPreloadMedia": "(max-width: 899px)"
   }
 ]

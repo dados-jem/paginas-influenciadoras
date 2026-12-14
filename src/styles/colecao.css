@@ -1,0 +1,250 @@
+/* Páginas de coleção (Beatrix Potter e Meus Primeiros Poemas Ilustrados), migradas do Clube em 14/12/2026.
+   Mobile first: medidas do Clube em 390 px; a partir de 900 px, grade de duas colunas. Tudo com prefixo c-. */
+@font-face{font-family:"Satoshi";src:url(/fonts/Satoshi-Variable.woff2) format("woff2");font-weight:300 900;font-display:swap}
+*,*::before,*::after{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth;scroll-padding-top:64px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:#fff;color:#1C2024;font:500 16px/1.4 "Satoshi",system-ui,-apple-system,"Segoe UI",sans-serif;text-rendering:optimizeLegibility}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit}
+h1,h2,h3{margin:0;font-family:"p22-mackinac-pro",Georgia,"Times New Roman",serif;font-weight:800;line-height:1.2;text-wrap:balance}
+p{margin:0}
+:root{--tinta:#1C2024;--texto:#60646C;--coral:#FF5540;--creme:#FFFAEE;--azul-claro:#F1F9FF;--verde:#3F7A5C}
+.c{overflow-x:clip}
+.c-wrap{width:100%;max-width:1160px;margin:0 auto;padding:0 20px}
+.c-texto{color:var(--texto)}
+.c-texto p+p{margin-top:1em}
+.c-texto--escuro{color:var(--tinta)}
+
+/* botões */
+.c-btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:12px 28px;border-radius:100px;font:700 16px/1.2 "Satoshi",system-ui,sans-serif;text-transform:uppercase;text-decoration:none;text-align:center;letter-spacing:.01em;transition:transform .2s,box-shadow .2s}
+.c-btn:hover{transform:translateY(-2px)}
+.c-btn:focus-visible{outline:3px solid var(--tinta);outline-offset:3px}
+.c-btn--coral{background:var(--coral);color:#fff;box-shadow:0 6px 16px #ff554038}
+.c-btn--p{min-height:32px;padding:6px 16px;font-size:12px}
+.c-btn--hero{background:var(--hero-btn);color:var(--hero-btn-txt);box-shadow:0 8px 20px #0000002e;margin-top:24px}
+.c-btn--largo{width:100%;margin-top:20px}
+.c-btn--borda{background:#fff;color:var(--coral);border:1px solid #E4E8EB;box-shadow:0 4px 10px #1c202414;font-size:14px;width:100%;min-height:44px}
+.c-btn--verde{background:#7FF96C;color:var(--tinta);width:100%;margin-top:20px}
+@media (prefers-reduced-motion:reduce){.c-btn{transition:none}.c-btn:hover{transform:none}}
+
+/* barra de compra: aparece depois do hero (sem JavaScript) */
+.c-topo{display:none}
+@supports (animation-timeline:scroll()){
+  .c-topo{display:block;position:fixed;inset:0 0 auto;z-index:30;background:#fff;box-shadow:0 2px 12px #1c20241f;animation:c-topo linear both;animation-timeline:scroll(root);animation-range:120px 220px}
+  @keyframes c-topo{from{opacity:0;visibility:hidden;transform:translateY(-100%)}to{opacity:1;visibility:visible;transform:none}}
+}
+.c-topo__in{display:flex;align-items:center;justify-content:space-between;min-height:56px}
+.c-topo .c-logo{width:85px}
+
+/* hero */
+.c-hero{background:var(--hero);color:#fff;text-align:center;overflow:hidden;padding-top:16px}
+.c-hero--beatrix-ii{background:var(--hero) radial-gradient(120% 70% at 50% 0,#f0a06f 0,#0000 70%)}
+.c-hero--beatrix-iii{background-image:radial-gradient(#ffffff1a 1px,#0000 1.2px);background-size:6px 6px;position:relative;padding-bottom:0}
+.c-hero--beatrix-iii::after{content:"";display:block;height:56px;margin-top:-56px;background:#FFE9B3;clip-path:ellipse(75% 100% at 50% 100%);position:relative}
+.c-hero--poemas{background:var(--hero) linear-gradient(180deg,#5B86C9 0,#6E9CDC 100%)}
+.c-hero__txt{display:flex;flex-direction:column;align-items:center}
+.c-hero .c-logo{width:132px;margin-bottom:24px}
+.c-hero h1{font-size:32px;font-weight:800;color:#fff}
+.c-hero--beatrix-iii h1{font-size:38px}
+.c-hero__kicker{margin:-8px 0 12px;line-height:1.3}
+.c-hero__k1{font:700 12px/1.4 "Satoshi",sans-serif;letter-spacing:.12em;text-transform:uppercase}
+.c-hero__k2{font:400 20px/1.3 "p22-mackinac-pro",Georgia,serif}
+.c-hero__marca{font:800 17px/1.3 "p22-mackinac-pro",Georgia,serif;margin-bottom:16px}
+.c-hero__sub{margin-top:16px;font-size:16px;line-height:1.4}
+.c-hero__aviso{margin-top:20px;font-size:14px;font-weight:600;letter-spacing:.06em;text-transform:uppercase}
+.c-selos{list-style:none;margin:20px 0 0;padding:0;display:flex;flex-wrap:wrap;justify-content:center;gap:8px}
+.c-selos li{display:flex;align-items:center;gap:6px;padding:6px 12px;border-radius:100px;background:#ffffff26;font-size:14px;font-weight:700}
+.c-selos svg{width:20px;height:20px;fill:currentColor}
+.c-selos--desk{display:none}
+.c-hero__arte{margin:28px -20px 0;display:flex;justify-content:center;align-items:flex-end}
+.c-hero__arte .hero__img{width:min(100%,420px);margin-bottom:-12%}
+.c-hero--beatrix-iii .c-hero__arte .hero__img{width:min(100%,370px);margin-bottom:0;position:relative;z-index:1}
+.c-hero--poemas .c-hero__arte{margin:24px -20px 0}
+.c-hero--poemas .c-hero__arte .hero__img{width:100%;max-width:none;margin:0}
+
+/* títulos de seção */
+.c-titulo{font-size:32px;text-align:center;color:var(--destaque)}
+.c-titulo--escuro{color:var(--tinta)}
+.c-titulo--esq{text-align:left}
+.c-titulo--m{font-size:28px;font-weight:500}
+.c-sub{margin-top:12px;text-align:center;color:var(--destaque);font-weight:700}
+.c-sub--escuro{color:var(--tinta);font:500 18px/1.35 "p22-mackinac-pro",Georgia,serif}
+
+/* por que é especial: trilho com rolagem no celular */
+.c-porque{background:var(--porque);padding:40px 0}
+.c-trilho{list-style:none;margin:0;padding:0 20px;scroll-padding-inline:20px;display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;-webkit-overflow-scrolling:touch;overscroll-behavior-x:contain}
+.c-trilho::-webkit-scrollbar{display:none}
+.c-trilho>li{flex:0 0 auto;scroll-snap-align:start}
+.c-trilho--cards{margin-top:32px}
+.c-card{width:min(78vw,300px);color:var(--destaque)}
+.c-card__img{width:100%;aspect-ratio:3/4;object-fit:cover;border:4px solid var(--destaque);border-radius:8px}
+.c-card h3{margin-top:16px;font-size:22px;font-weight:500}
+.c-card__txt{margin-top:12px}
+
+/* livros */
+.c-livros{background:var(--creme);padding:40px 0 24px}
+.c-livro{margin-top:48px}
+.c-livro__arte{position:relative;display:flex;align-items:flex-end;min-height:120px}
+.c-livro__capa{width:62%;max-width:300px;filter:drop-shadow(0 18px 22px #0000002e)}
+.c-livro--duo .c-livro__capa{width:58%}
+.c-livro__pers{position:absolute;right:-20px;bottom:0;width:44%;max-width:240px}
+.c-livro:not(.c-livro--duo) .c-livro__arte{justify-content:center}
+.c-livro:not(.c-livro--duo) .c-livro__capa{width:80%;max-width:420px;filter:none}
+.c-livro__txt{margin-top:24px}
+.c-livro h3{font-size:28px;font-style:italic;font-weight:700}
+.c-livro__sub{margin-top:12px;color:var(--sub);font:italic 700 18px/1.2 "p22-mackinac-pro",Georgia,serif}
+.c-livro__desc{margin-top:12px;color:var(--texto)}
+.c-livro__desc p+p{margin-top:1em}
+.c-livro__verso{margin:16px 0 0;padding:0;color:var(--sub);font:italic 400 19px/1.35 "p22-mackinac-pro",Georgia,serif;white-space:pre-line}
+
+/* oferta */
+.c-oferta{padding:40px 0;background:#fff}
+.c-oferta__titulo{text-align:center;font-weight:800;color:var(--tinta)}
+.c-oferta__titulo>span{display:block}
+.c-oferta__k,.c-oferta__k2{font:500 22px/1.4 "Satoshi",sans-serif;color:var(--destaque)}
+.c-oferta__k2{font-weight:700}
+.c-oferta__t{font-size:37px;line-height:1}
+.c-oferta__card{max-width:560px;margin:24px auto 0;border-radius:16px;overflow:hidden;background:#fff;box-shadow:0 10px 40px #1c202424}
+.c-oferta__arte{position:relative;background:#FFE7BF;padding:20px}
+.c-oferta__img{width:100%;margin:0 auto}
+.c-oferta__selo{position:absolute;left:16px;bottom:16px;width:72px;height:72px;border-radius:50%;background:var(--coral);color:#fff;display:flex;flex-direction:column;align-items:center;justify-content:center;font:700 11px/1 "Satoshi",sans-serif;transform:rotate(-12deg);box-shadow:0 0 0 3px #fff inset}
+.c-oferta__selo b{font:800 24px/1 "p22-mackinac-pro",Georgia,serif}
+.c-oferta__corpo{padding:24px 20px 28px}
+.c-oferta__nome{font-size:24px;font-weight:500}
+.c-check{list-style:none;margin:16px 0 0;padding:0;display:grid;gap:8px;font-weight:600}
+.c-check li{position:relative;padding-left:28px}
+.c-check li::before{content:"";position:absolute;left:0;top:1px;width:18px;height:18px;border-radius:50%;background:#2FB34A url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Cpath d='M6 12.5l4 4 8-9' fill='none' stroke='%23fff' stroke-width='3' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center/12px no-repeat}
+.c-preco{margin-top:20px}
+.c-preco__de{color:#FF3D25;font-weight:700;font-size:15px}
+.c-preco__por{font-size:20px;color:var(--tinta)}
+.c-preco__por b{font-size:30px;font-weight:700}
+.c-preco__por small{font-size:14px;color:var(--texto)}
+.c-preco__parc{color:#0000005c;font-weight:600}
+.c-preco__por--centro,.c-preco__parc--centro{text-align:center}
+.c-oferta__nota{margin-top:16px;color:var(--texto);font-size:13px;text-align:center}
+.c-oferta__nota a{text-decoration:underline}
+
+/* livros avulsos */
+.c-avulsos{padding:8px 0 40px;background:#fff}
+.c-avulsos__titulo{font-size:22px;font-weight:500}
+.c-trilho--avulsos{margin-top:20px;padding-bottom:12px}
+.c-avulso{width:200px;border:1px solid #F0F0F0;border-radius:12px;overflow:hidden;padding:0 0 16px;box-shadow:0 4px 14px #1c20240f;display:flex;flex-direction:column}
+.c-avulso__arte{background:#F3F3F3;height:200px;display:flex;align-items:center;justify-content:center;padding:16px}
+.c-avulso__arte img{max-height:168px;width:auto;filter:drop-shadow(0 6px 8px #00000026)}
+.c-avulso h3{margin:16px 16px 0;font-size:19px;font-style:italic;font-weight:500;flex:1}
+.c-avulso__preco{margin:12px 16px 0;font-size:20px;font-weight:600}
+.c-avulso__preco small{font-size:12px;color:var(--texto);font-weight:500}
+.c-avulso .c-btn{margin:12px 16px 0;width:auto}
+
+/* autora */
+.c-autora{background:var(--creme) linear-gradient(180deg,#FFF6D9 0,#FFFAEE 60%);padding:40px 0}
+.c-autora__foto img{width:180px;border:4px solid #fff;box-shadow:0 10px 30px #0000002e;margin-bottom:28px}
+
+/* editora */
+.c-editora{padding:40px 0;background:#fff}
+.c-editora__colagem{margin-top:24px;display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.c-editora__colagem img{border-radius:6px;width:100%;object-fit:cover}
+.c-editora__f1{grid-column:1/3;aspect-ratio:16/9;background:#FFF8DB}
+.c-editora__f2{grid-column:1/3;aspect-ratio:16/9}
+.c-editora__f3{grid-column:2/3;aspect-ratio:4/5}
+
+/* nossos livros sempre */
+.c-sempre{padding:16px 0 40px;background:#fff}
+.c-sempre__lista{list-style:none;margin:20px 0 0;padding:0;display:grid;gap:24px}
+.c-sempre__lista li{display:grid;grid-template-columns:40px 1fr;gap:12px;align-items:start}
+.c-sempre__ic svg{width:40px;height:40px}
+.c-sempre h3{font-size:22px;font-weight:500;line-height:40px}
+.c-sempre__lista p{grid-column:1/3;margin-top:4px;color:var(--texto)}
+.c-sempre__lista li>div{display:contents}
+
+/* depoimentos */
+.c-depo{background:var(--azul-claro);padding:40px 0}
+.c-depo__cab{position:relative}
+.c-depo__lista{list-style:none;margin:28px 0 0;padding:0;display:grid;gap:16px}
+.c-depo__card{background:#fff;border-radius:12px;padding:20px;color:var(--texto);box-shadow:0 2px 10px #1c20240a}
+.c-depo__quem{display:flex;align-items:center;gap:12px;margin-bottom:16px;color:var(--tinta)}
+.c-depo__quem img{width:48px;height:48px;border-radius:50%;object-fit:cover}
+.c-depo__quem b{flex:1;font-size:16px}
+.c-depo__cor{width:16px;height:16px;fill:#F06B6B}
+
+/* perguntas frequentes */
+.c-faq{padding:40px 0;background:#fff}
+.c-faq .c-texto{margin-top:12px}
+.c-faq__lista{margin-top:24px;display:grid;gap:10px}
+.c-faq__item{background:#F5F6F7;border-radius:8px}
+.c-faq__item summary{list-style:none;cursor:pointer;display:flex;gap:16px;align-items:center;padding:14px 16px;font-weight:700;color:var(--tinta)}
+.c-faq__item summary::-webkit-details-marker{display:none}
+.c-faq__item summary::before{content:"+";font-size:22px;line-height:1;font-weight:500}
+.c-faq__item[open] summary::before{content:"–"}
+.c-faq__item summary:focus-visible{outline:3px solid var(--tinta);outline-offset:2px;border-radius:8px}
+.c-faq__item>div{padding:0 16px 16px 44px;color:var(--texto)}
+.c-wpp{margin-top:32px;background:var(--verde);color:#fff;border-radius:12px;padding:28px 20px}
+.c-wpp svg{width:36px;height:36px;fill:#fff}
+.c-wpp h3{margin-top:20px;font-size:19px;font-weight:500}
+.c-wpp p{margin-top:12px;font-size:15px}
+
+/* Meus Primeiros Poemas: poesia e criadoras */
+.c-poesia{background:var(--creme);padding:24px 0 40px}
+.c-poesia .c-texto{margin-top:16px}
+.c-poesia__h{margin-top:28px;font-size:22px;font-weight:500}
+.c-poesia__lista{list-style:none;margin:16px 0 0;padding:0;display:grid;gap:12px}
+.c-poesia__lista li{border:1px solid #F3D9A6;border-radius:12px;padding:20px;background:#FFFCF3;font-weight:700}
+.c-poesia__ic{display:inline-flex;width:56px;height:56px;border-radius:12px;background:#FFE7BF;align-items:center;justify-content:center;margin-bottom:12px}
+.c-poesia__ic svg{width:32px;height:32px}
+.c-criadoras{background:var(--creme);padding:24px 0 40px}
+.c-criadoras__lista{list-style:none;margin:24px 0 0;padding:0;display:grid;gap:40px;text-align:center}
+.c-criadora img{width:160px;margin:0 auto;border:6px solid #F4E8CC;outline:1px solid #C9B78F}
+.c-criadora h3{margin-top:16px;font-size:20px;font-weight:500}
+.c-criadora p{margin-top:8px;color:var(--tinta);font-size:15px}
+
+/* rodapé e WhatsApp flutuante */
+.c-rodape{padding:32px 0 96px;background:#fff;font-size:14px}
+.c-rodape .c-logo{width:110px;margin-bottom:16px}
+.c-rodape p{margin-top:12px}
+.c-rodape__redes{display:flex;gap:8px;margin-top:12px}
+.c-rodape__redes a{display:inline-flex;width:32px;height:32px;border-radius:6px;background:#F0F0F0;align-items:center;justify-content:center}
+.c-rodape__redes svg{width:18px;height:18px;fill:var(--tinta)}
+.c-zap{position:fixed;right:16px;bottom:16px;z-index:25;width:56px;height:56px;border-radius:50%;background:#25D366;display:flex;align-items:center;justify-content:center;box-shadow:0 6px 18px #0000003d}
+.c-zap svg{width:30px;height:30px;fill:#fff}
+
+/* telas maiores */
+@media (min-width:900px){
+  .c-wrap{padding:0 32px}
+  .c-hero{text-align:left;padding-top:40px}
+  .c-hero__grade{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:end}
+  .c-hero__txt{align-items:flex-start;padding-bottom:64px}
+  .c-hero h1{font-size:44px}
+  .c-hero--beatrix-iii h1{font-size:48px}
+  .c-selos{justify-content:flex-start}
+  .c-selos--desk{display:flex}
+  .c-hero__arte{margin:0}
+  .c-hero__arte .hero__img{width:100%;max-width:520px;margin-bottom:-8%}
+  .c-hero--beatrix-iii .c-hero__arte .hero__img{max-width:460px}
+  .c-hero--poemas .c-hero__grade{grid-template-columns:1fr;text-align:center}
+  .c-hero--poemas .c-hero__txt{align-items:center;padding-bottom:0}
+  .c-hero--poemas .c-selos{justify-content:center}
+  .c-titulo{font-size:40px}
+  .c-trilho{max-width:1160px;margin-left:auto;margin-right:auto;padding:0 32px;overflow:visible;display:grid;grid-auto-flow:column;grid-auto-columns:1fr}
+  .c-card{width:auto}
+  .c-livro{display:grid;grid-template-columns:5fr 6fr;gap:56px;align-items:center;margin-top:72px}
+  .c-livro--inv .c-livro__arte{order:2}
+  .c-livro__txt{margin-top:0}
+  .c-livro h3{font-size:34px}
+  .c-oferta__card{max-width:960px;display:grid;grid-template-columns:1fr 1fr}
+  .c-oferta__arte{display:flex;align-items:center}
+  .c-oferta__corpo{padding:36px}
+  .c-avulsos .c-wrap{text-align:left}
+  .c-trilho--avulsos{grid-auto-columns:minmax(0,220px);justify-content:start}
+  .c-avulso{width:auto}
+  .c-autora__grade,.c-editora__grade,.c-faq__grade,.c-poesia__grade{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+  .c-autora__foto{display:flex;justify-content:center}
+  .c-autora__foto img{width:300px;margin:0}
+  .c-editora__colagem{margin-top:0}
+  .c-sempre__lista{grid-template-columns:repeat(3,1fr);gap:32px}
+  .c-depo__lista{grid-template-columns:repeat(3,1fr);align-items:start}
+  .c-faq__grade{align-items:start}
+  .c-wpp{margin-top:0;position:sticky;top:88px}
+  .c-criadoras__lista{grid-template-columns:1fr 1fr}
+  .c-rodape{padding-bottom:48px}
+}
