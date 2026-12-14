@@ -42,7 +42,8 @@ p{margin:0}
 .c-hero--beatrix-ii{background:var(--hero) radial-gradient(120% 70% at 50% 0,#f0a06f 0,#0000 70%)}
 .c-hero--beatrix-iii{background-image:radial-gradient(#ffffff1a 1px,#0000 1.2px);background-size:6px 6px;position:relative;padding-bottom:0}
 .c-hero--beatrix-iii::after{content:"";display:block;height:56px;margin-top:-56px;background:#FFE9B3;clip-path:ellipse(75% 100% at 50% 100%);position:relative}
-.c-hero--poemas{background:var(--hero) linear-gradient(180deg,#5B86C9 0,#6E9CDC 100%)}
+.c-hero--poemas{background:linear-gradient(180deg,#5B86C9 0,#6A98D8 45%)}
+@media (min-width:900px){.c-hero--poemas{background:linear-gradient(180deg,#5B86C9 0,#6E9CDC 100%)}}
 .c-hero__txt{display:flex;flex-direction:column;align-items:center}
 .c-hero .c-logo{width:132px;margin-bottom:24px}
 .c-hero h1{font-size:32px;font-weight:800;color:#fff}
