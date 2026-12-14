@@ -1,0 +1,7 @@
+---
+import pages from '../../content/pages.json';
+import ColecaoLanding from '../../layouts/ColecaoLanding.astro';
+import content from '../../content/meus-primeiros-poemas-ilustrados.html?raw';
+const page = pages.find(p => p.key === 'meus-primeiros-poemas-ilustrados');
+---
+<ColecaoLanding page={page} content={content} />

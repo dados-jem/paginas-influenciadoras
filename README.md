@@ -120,6 +120,16 @@ Resultado incerto nunca autoriza repetir upload ou criação. Relacione o ID ret
 
 `npm run deploy:preview` usa o projeto independente `paginas-influenciadoras` com dry-run/apply por hash; não publica no domínio final. `npm run verify:published` relê esse preview. O workspace de operações também oferece `influenciadoras:publish:lp` e `influenciadoras:mirror` para integrar os recibos e conservar a fonte local compartilhada.
 
+## Páginas de coleção (vindas do Clube)
+
+Em 14/12/2026 as páginas da Coleção Beatrix Potter e dos cartonados que estavam no WordPress do Clube passaram para cá, com o mesmo texto, a mesma ordem de seções e os mesmos links: `/beatrix-potter/` (Combo I), `/beatrix-potter-a/` e `/beatrix-potter-b/` (Combo II, teste A/B), `/beatrix-potter-iii/` (Combo III) e `/meus-primeiros-poemas-ilustrados/` (box de cartonados).
+
+- Registro com `template: "colecao"` em `src/content/pages.json`; conteúdo em `src/content/<key>.html`; uma rota estática por slug em `src/pages/<slug>/index.astro` e o layout `src/layouts/ColecaoLanding.astro`, com o CSS `src/styles/colecao.css` embutido (sem folha que bloqueia) e imagens em `public/media/colecoes/`.
+- `storeLinks` diz quantos links da loja a página tem (o botão da oferta mais os livros avulsos); `npm run build` confere esse número, o produto e os preços.
+- Preços: os da wBuy (tabela Varejo) conferidos em 14/12/2026, não os que o Clube mostrava. Parcelas pela regra da loja (até 12x sem juros, parcela mínima de R$ 20). Livros avulsos a R$ 46,00.
+- Mackinac pelo kit da Adobe (`use.typekit.net/ysa4wfa.css`), carregado sem bloquear; Satoshi local. A fonte "giulia" do título dos cartonados no Clube não está no kit e cai para o Mackinac.
+- O gerador que leu as páginas congeladas do Clube fica fora deste repositório. Ajustes daqui para frente podem ser feitos direto no HTML de cada página.
+
 ## Campanhas existentes
 
 [Cássia Kawamura](https://lp.joaoemariaeditora.com.br/combo-da-cassia-kawamura/) tem dez livros. [Forja Diária](https://lp.joaoemariaeditora.com.br/combo-da-forja-diaria/) começa com oito, sem A Loja da Dona Miloca e Fábulas de Esopo para os Pitiquinhos. Não reintroduza os dois livros nem artes da composição antiga. A ampliação futura precisa atualizar cadastro comercial, composição, preços e imagens juntos.
