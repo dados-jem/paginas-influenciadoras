@@ -7,6 +7,7 @@
     "description": "Uma seleção especial feita pela Cássia, com poesias, histórias de santos e contos japoneses para cultivar a imaginação, a linguagem e as virtudes desde cedo.",
     "heroImage": "/media/cassia/hero.webp",
     "socialImage": "/media/cassia/compartilhar.jpg",
+    "delivery": "local",
     "status": "published",
     "productUrl": "https://www.joaoemariaeditora.com.br/combo-da-cassia-kawamura/",
     "pricing": {
@@ -31,6 +32,7 @@
     "description": "Uma seleção especial da Forja Kids, com mitos gregos, contos orientais e histórias para dormir que acompanham as crianças em cada fase.",
     "heroImage": "/media/forja/hero-8-livros-v1.webp",
     "socialImage": "/media/forja/compartilhar-8-livros-v1.jpg",
+    "delivery": "local",
     "status": "published",
     "productUrl": "https://www.joaoemariaeditora.com.br/combo-da-forja-diaria/",
     "pricing": {
